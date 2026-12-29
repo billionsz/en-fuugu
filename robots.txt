@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://fuugufoamingtoiletcleaner.onrender.com/sitemap.xml
+Sitemap: https://en-fuugu.onrender.com/sitemap.xml
